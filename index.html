@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Typing Speed Tester</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>⌨️ Typing Speed Tester</h1>
+
+    <p class="subtitle">
+      Test your typing speed and accuracy in real-time
+    </p>
+
+    <div class="quote-box">
+      <p id="quote"></p>
+    </div>
+
+    <textarea
+      id="input"
+      placeholder="Start typing here..."
+      disabled
+    ></textarea>
+
+    <div class="stats">
+      <div>
+        <span id="time">60</span>
+        <small>Seconds</small>
+      </div>
+      <div>
+        <span id="wpm">0</span>
+        <small>WPM</small>
+      </div>
+      <div>
+        <span id="accuracy">100%</span>
+        <small>Accuracy</small>
+      </div>
+    </div>
+
+    <button id="startBtn">Start Test</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
